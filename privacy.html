@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HiZOO — Privacy Policy</title>
+<style>
+  :root {
+    --accent: #E8632C;
+    --text: #26221F;
+    --muted: #6B6560;
+    --bg: #FFFBF8;
+    --card: #FFFFFF;
+    --line: #EADFD7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #FF8A5C;
+      --text: #F2EDE9;
+      --muted: #A89F98;
+      --bg: #1B1815;
+      --card: #262220;
+      --line: #3A332E;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 24px 0 4px; }
+  h2 { font-size: 1.25rem; margin: 36px 0 8px; color: var(--accent); }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+  p, li { font-size: 1rem; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
+  a { color: var(--accent); }
+  footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 0.9rem; }
+  code { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>HiZOO Privacy Policy</h1>
+  <p class="meta">Effective 9 July 2026 · <a href="./delete-account.html">How to delete your account</a></p>
+
+  <p>HiZOO is a pet care app that helps you track your pet's meals, weight, and
+  medications, with optional AI features. This policy explains, in plain
+  language, what data the app handles and why. The short version: your data is
+  used only to run the app for you, it is never sold, there are no ads, and you
+  can export or permanently delete everything at any time.</p>
+
+  <h2>Who is responsible for your data</h2>
+  <p>HiZOO is built and operated by Andrei Purice (the "data controller" under
+  EU law). For anything privacy-related, contact:
+  <a href="mailto:puricce300@gmail.com">puricce300@gmail.com</a>.</p>
+
+  <h2>What we collect</h2>
+  <table>
+    <tr><th>Data</th><th>What it includes</th><th>Why</th></tr>
+    <tr><td>Account</td><td>Your email address and a random account ID</td><td>Signing you in and keeping your data yours (contract)</td></tr>
+    <tr><td>Pet profiles</td><td>Names, species, breed, birthday, weight and other details you enter</td><td>The core function of the app (contract)</td></tr>
+    <tr><td>Pet photos</td><td>Photos you choose to add</td><td>Your pet's profile, and — only with your consent — AI analysis (see below)</td></tr>
+    <tr><td>Tracking logs</td><td>Meals, calories, weights, medication schedules and check-offs</td><td>The core function of the app (contract)</td></tr>
+    <tr><td>Purchase state</td><td>Whether your account has an active subscription (never your card details)</td><td>Unlocking premium features (contract)</td></tr>
+    <tr><td>Diagnostics</td><td>Crash reports and error logs, with emails and file paths stripped</td><td>Fixing bugs (legitimate interest)</td></tr>
+    <tr><td>Usage analytics</td><td>A small set of in-app events (e.g. "meal logged"), tied to your account ID</td><td>Improving the app (you can turn this off in Settings)</td></tr>
+  </table>
+  <p>HiZOO tracks pets, not people. Your pet's weight and medication data is
+  pet data — the app collects no human health information.</p>
+
+  <h2>AI features and your consent</h2>
+  <div class="card">
+    <p><strong>Nothing is sent to an AI service until you explicitly agree</strong>
+    on the consent screen shown before the photo step. If you decline, every AI
+    feature stays off and the whole app remains usable with manual entry.</p>
+  </div>
+  <p>If you consent, two features send data to <strong>Google's Gemini API</strong>,
+  which processes it on our behalf:</p>
+  <ul>
+    <li><strong>Photo analysis</strong> — pet photos you select are analyzed to
+    suggest species, breed, and an estimated weight range. The suggestions are
+    always editable drafts; nothing is saved without your confirmation.</li>
+    <li><strong>Diet reports</strong> (premium) — a summary of your pet's profile
+    and recent tracking numbers (computed by the app) is sent so the report can
+    explain them. Medication dose amounts are never included in what we send.</li>
+  </ul>
+  <p>Google may process this data on servers outside the EU, including in the
+  United States — this transfer is protected by EU-approved safeguards (see
+  "Where your data lives"). Under the paid Google API terms HiZOO uses, Google
+  does not use your data to train its AI models. AI outputs in HiZOO are
+  suggestions about pet care, never medical advice, and never include
+  medication dosing.</p>
+
+  <h2>Service providers we rely on</h2>
+  <table>
+    <tr><th>Provider</th><th>What they do for HiZOO</th><th>Where</th></tr>
+    <tr><td>Supabase</td><td>Database, sign-in, and photo storage — where your account data lives</td><td>EU (Frankfurt, eu-central-1)</td></tr>
+    <tr><td>Google (Gemini API)</td><td>AI photo analysis and diet reports, only with your consent</td><td>EU/US</td></tr>
+    <tr><td>RevenueCat</td><td>Subscription management (works with Apple/Google billing; card details never reach us)</td><td>US</td></tr>
+    <tr><td>Sentry</td><td>Crash reporting, scrubbed of emails and file paths</td><td>US/EU</td></tr>
+    <tr><td>PostHog</td><td>Usage analytics for the events listed above — off if you opt out</td><td>EU/US</td></tr>
+    <tr><td>Expo (EAS)</td><td>App builds and app updates delivery</td><td>US</td></tr>
+  </table>
+  <p>Each provider acts under a data-processing agreement and may only use the
+  data to provide their service to HiZOO. We do not sell or rent your data to
+  anyone, and there are no advertising or tracking SDKs in the app.</p>
+
+  <h2>Where your data lives</h2>
+  <p>Your account data is stored in the EU (Frankfurt, Germany). Some providers
+  above process data in the United States; those transfers rely on EU-approved
+  safeguards — the EU–US Data Privacy Framework or Standard Contractual
+  Clauses, depending on the provider.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li>Your data is kept while your account exists.</li>
+    <li>If you delete your account, everything enters a 14-day grace window
+    (so you can change your mind), then is <strong>permanently and completely
+    erased</strong> — account, pets, logs, photos, reports, and exports.</li>
+    <li>Purchase records are also held by Apple/Google/RevenueCat under their
+    own policies, as required for billing.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>Under the GDPR (and similar laws) you can:</p>
+  <ul>
+    <li><strong>Export</strong> — download a complete copy of your data
+    (Settings → Export data; delivered as JSON and CSV files).</li>
+    <li><strong>Correct</strong> — every pet detail and log entry is editable in the app.</li>
+    <li><strong>Delete</strong> — permanently erase your account from Settings.
+    See <a href="./delete-account.html">the deletion page</a> for exactly how it works.</li>
+    <li><strong>Withdraw consent</strong> — AI features stop the moment you
+    withdraw consent; analytics stop when you opt out in Settings.</li>
+    <li><strong>Complain</strong> — you can lodge a complaint with your local
+    data-protection authority (in Romania: <a href="https://www.dataprotection.ro">ANSPDCP</a>).</li>
+  </ul>
+  <p>For anything you can't do in the app, email
+  <a href="mailto:puricce300@gmail.com">puricce300@gmail.com</a> from your
+  account email and we'll respond within 30 days.</p>
+
+  <h2>Payments</h2>
+  <p>Subscriptions are billed by Apple's App Store or Google Play. HiZOO and
+  RevenueCat only see whether a subscription is active — never your card or
+  bank details.</p>
+
+  <h2>Children</h2>
+  <p>HiZOO is not directed at children under 13, and we do not knowingly
+  collect data from them.</p>
+
+  <h2>Not veterinary advice</h2>
+  <p>HiZOO is a tracking tool. Nothing in the app — including AI diet reports —
+  is a substitute for veterinary care, and the app never suggests medication
+  doses. For anything medical, talk to your vet.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes in a way that matters, we'll note it in the app and
+  update the date at the top of this page.</p>
+</main>
+<footer>
+  HiZOO · <a href="./privacy.html">Privacy Policy</a> · <a href="./delete-account.html">Account deletion</a>
+</footer>
+</body>
+</html>
